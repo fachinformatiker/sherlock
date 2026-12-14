@@ -17,7 +17,7 @@ Instapaper
 Linktree
 Memrise
 ObservableHQ
-OurDJTalk
+Odysee
 PCGamer
 Rarible
 Realmeye
@@ -31,7 +31,6 @@ Spotify
 TryHackMe
 Velomania
 Vero
-Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
